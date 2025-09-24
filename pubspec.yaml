@@ -1,24 +1,23 @@
 name: slider_button
 description: Customizable slider button widget for activating/deactivating some event.
-version: 2.0.0
-homepage: https://github.com/anirudhsharma392/Slider-Button
+version: 2.0.1
+#homepage: https://github.com/anirudhsharma392/Slider-Button
 
 environment:
-  sdk: ">=2.12.0 <3.0.0"
+  sdk: ">=3.3.0 <4.0.0"
 
 dependencies:
-  vibration: ^1.7.4-nullsafety.0
-  shimmer: ^2.0.0
   flutter:
     sdk: flutter
+  vibration: ^3.1.4
+  shimmer: ^3.0.0
+
 
 dev_dependencies:
-  flutter_test:
-    sdk: flutter
-
+  flutter_lints: ^6.0.0
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
 
 # The following section is specific to Flutter.
 flutter:
-
+  uses-material-design: true
